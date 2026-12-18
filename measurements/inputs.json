@@ -1,0 +1,26 @@
+{
+  "easy": [
+    "This product totally changed my morning routine!",
+    "Arrived broken and support never answered my emails.",
+    "It works fine. Nothing special, nothing bad.",
+    "Absolutely the best purchase I have made all year.",
+    "The battery died after two days. Very disappointed.",
+    "Shipping was quick and the packaging was neat.",
+    "I expected more for the price, but it does the job.",
+    "Terrible fit, the seams split on the first wash.",
+    "Five stars, my kids love it and it is so easy to clean.",
+    "Average quality, I would not buy it again but it is not useless."
+  ],
+  "hard": [
+    "def avg(xs): return sum(xs) / len(xs)  # crashes on []",
+    "def find_index(items, x):\n    for i in range(len(items)):\n        if items[i] == x:\n            return i\n    return -1 if False else None\n# caller does: idx = find_index(a, 3); print(a[idx])",
+    "def count_words(s):\n    counts = {}\n    for w in s.split():\n        counts[w] = counts.get(w, 0) + 1\n    return counts\n# expected lowercase-insensitive counts",
+    "for i in range(len(nums)):\n    if nums[i] > 0:\n        del nums[i]",
+    "def fetch_user(db, uid):\n    row = db.query('SELECT * FROM users WHERE id = %s' % uid)\n    return row[0]['name']",
+    "total = 0\nfor price in prices:\n    total += price * 1.2\nprint(round(total, 2) == 100.0)",
+    "import threading\ncounter = 0\ndef inc():\n    global counter\n    for _ in range(100000):\n        counter += 1\nthreads = [threading.Thread(target=inc) for _ in range(4)]",
+    "def is_palindrome(s):\n    return s == s[::-1] and len(s) > 0\nprint(is_palindrome('Racecar'))",
+    "async def load(urls):\n    results = []\n    for u in urls:\n        results.append(await fetch(u))\n    return results\n# fetch is a coroutine; intended to run concurrently",
+    "def read_config(path):\n    f = open(path)\n    data = f.read()\n    f.close()\n    return json.loads(data)  # json not imported"
+  ]
+}

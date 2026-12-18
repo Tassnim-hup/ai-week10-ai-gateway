@@ -1,0 +1,29 @@
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm.turn_on_debug()'.
+
+requested_model: ollama/this-model-does-not-exist:0b
+served_by:       ollama/llama3.1:8b
+used_fallback:   True
+primary_error:   NotFoundError: litellm.NotFoundError: OllamaException - {"error":"model 'this-model-does-not-exist:0b' not found"}
+latency_s:       12.97
+text:            Positive.
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm.turn_on_debug()'.
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm.turn_on_debug()'.
+
+loop guard: raised NotFoundError after attempts: ['ollama/this-model-does-not-exist:0b', 'ollama/also-missing:0b']
+fallback test PASSED
