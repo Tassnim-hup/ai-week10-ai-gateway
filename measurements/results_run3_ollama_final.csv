@@ -1,0 +1,21 @@
+run_id,task,requested_model,served_by,used_fallback,primary_error,latency_s,prompt_tokens,completion_tokens,cost_usd,cost_basis,status,output_preview
+1,easy,ollama/llama3.2:3b,ollama/llama3.2:3b,False,,5.063,47,2,0.0,local ollama = $0 (LiteLLM table),ok,Positive
+2,easy,ollama/llama3.2:3b,ollama/llama3.2:3b,False,,0.12,49,2,0.0,local ollama = $0 (LiteLLM table),ok,Negative
+3,easy,ollama/llama3.2:3b,ollama/llama3.2:3b,False,,0.151,49,3,0.0,local ollama = $0 (LiteLLM table),ok,Neutral.
+4,easy,ollama/llama3.2:3b,ollama/llama3.2:3b,False,,0.124,49,2,0.0,local ollama = $0 (LiteLLM table),ok,Positive
+5,easy,ollama/llama3.2:3b,ollama/llama3.2:3b,False,,0.125,49,2,0.0,local ollama = $0 (LiteLLM table),ok,Negative
+6,easy,ollama/llama3.2:3b,ollama/llama3.2:3b,False,,0.124,48,2,0.0,local ollama = $0 (LiteLLM table),ok,Positive
+7,easy,ollama/llama3.2:3b,ollama/llama3.2:3b,False,,0.182,52,3,0.0,local ollama = $0 (LiteLLM table),ok,Neutral.
+8,easy,ollama/llama3.2:3b,ollama/llama3.2:3b,False,,0.182,51,3,0.0,local ollama = $0 (LiteLLM table),ok,Negative.
+9,easy,ollama/llama3.2:3b,ollama/llama3.2:3b,False,,0.146,54,2,0.0,local ollama = $0 (LiteLLM table),ok,Positive
+10,easy,ollama/llama3.2:3b,ollama/llama3.2:3b,False,,0.175,54,3,0.0,local ollama = $0 (LiteLLM table),ok,Neutral.
+11,hard,ollama/llama3.1:8b,ollama/llama3.1:8b,False,,46.522,42,261,0.0,local ollama = $0 (LiteLLM table),ok,**Bug Explanation**  The bug in this code lies in the fact t
+12,hard,ollama/llama3.1:8b,ollama/llama3.1:8b,False,,67.373,78,374,0.0,local ollama = $0 (LiteLLM table),ok,### Bug Explanation  The bug in the provided code is the inc
+13,hard,ollama/llama3.1:8b,ollama/llama3.1:8b,False,,56.627,68,339,0.0,local ollama = $0 (LiteLLM table),ok,### Bug and Fix  The code provided attempts to count the occ
+14,hard,ollama/llama3.1:8b,ollama/llama3.1:8b,False,,21.466,46,293,0.0,local ollama = $0 (LiteLLM table),ok,**Bug:**  The bug in this code lies in the way it attempts t
+15,hard,ollama/llama3.1:8b,ollama/llama3.1:8b,False,,37.393,59,526,0.0,local ollama = $0 (LiteLLM table),ok,### Bug in the Code  The bug in this code is that it does no
+16,hard,ollama/llama3.1:8b,ollama/llama3.1:8b,False,,37.15,58,425,0.0,local ollama = $0 (LiteLLM table),ok,**Bug Explanation**  The bug in this code is in the last lin
+17,hard,ollama/llama3.1:8b,ollama/llama3.1:8b,False,,66.023,72,467,0.0,local ollama = $0 (LiteLLM table),ok,### Bug Explanation  The code is attempting to increment a s
+18,hard,ollama/llama3.1:8b,ollama/llama3.1:8b,False,,62.288,55,454,0.0,local ollama = $0 (LiteLLM table),ok,### Code Explanation  The code defines a function `is_palind
+19,hard,ollama/llama3.1:8b,ollama/llama3.1:8b,False,,35.511,62,305,0.0,local ollama = $0 (LiteLLM table),ok,### Bug Explanation  The bug in this code is that it is not 
+20,hard,ollama/llama3.1:8b,ollama/llama3.1:8b,False,,35.913,58,396,0.0,local ollama = $0 (LiteLLM table),ok,### Bug Explanation:  The code has two main issues:  1. **Mi
