@@ -1,0 +1,21 @@
+run_id,task,requested_model,served_by,used_fallback,primary_error,latency_s,prompt_tokens,completion_tokens,cost_usd,cost_basis,status,output_preview
+1,easy,ollama/llama3.2:3b,ollama/llama3.2:3b,False,,4.481,47,2,0.0,local ollama = $0 (LiteLLM table),ok,Positive
+2,easy,ollama/llama3.2:3b,ollama/llama3.2:3b,False,,0.137,49,2,0.0,local ollama = $0 (LiteLLM table),ok,Negative
+3,easy,ollama/llama3.2:3b,ollama/llama3.2:3b,False,,0.151,49,3,0.0,local ollama = $0 (LiteLLM table),ok,Neutral.
+4,easy,ollama/llama3.2:3b,ollama/llama3.2:3b,False,,0.129,49,2,0.0,local ollama = $0 (LiteLLM table),ok,Positive
+5,easy,ollama/llama3.2:3b,ollama/llama3.2:3b,False,,0.131,49,2,0.0,local ollama = $0 (LiteLLM table),ok,Negative
+6,easy,ollama/llama3.2:3b,ollama/llama3.2:3b,False,,0.121,48,2,0.0,local ollama = $0 (LiteLLM table),ok,Positive
+7,easy,ollama/llama3.2:3b,ollama/llama3.2:3b,False,,0.158,52,2,0.0,local ollama = $0 (LiteLLM table),ok,Neutral
+8,easy,ollama/llama3.2:3b,ollama/llama3.2:3b,False,,0.16,51,2,0.0,local ollama = $0 (LiteLLM table),ok,Negative
+9,easy,ollama/llama3.2:3b,ollama/llama3.2:3b,False,,0.154,54,2,0.0,local ollama = $0 (LiteLLM table),ok,Positive
+10,easy,ollama/llama3.2:3b,ollama/llama3.2:3b,False,,0.15,54,2,0.0,local ollama = $0 (LiteLLM table),ok,Neutral
+11,hard,ollama/llama3.1:8b,ollama/llama3.1:8b,False,,86.446,42,240,0.0,local ollama = $0 (LiteLLM table),ok,**Bug Explanation**  The bug in this code is that it does no
+12,hard,ollama/llama3.1:8b,none,False,"litellm.Timeout: OllamaException: litellm.Timeout: Read timed out. Timeout passed=120.0, time taken=120.188 seconds",,,,,hosted: LiteLLM table (not used in this run),error: Timeout,
+13,hard,ollama/llama3.1:8b,none,False,"litellm.Timeout: OllamaException: litellm.Timeout: Read timed out. Timeout passed=120.0, time taken=122.039 seconds",,,,,hosted: LiteLLM table (not used in this run),error: Timeout,
+14,hard,ollama/llama3.1:8b,ollama/llama3.1:8b,False,,49.558,46,380,0.0,local ollama = $0 (LiteLLM table),ok,**Bug Explanation**  The bug in this code is due to the way 
+15,hard,ollama/llama3.1:8b,none,False,"litellm.Timeout: OllamaException: litellm.Timeout: Read timed out. Timeout passed=120.0, time taken=120.071 seconds",,,,,hosted: LiteLLM table (not used in this run),error: Timeout,
+16,hard,ollama/llama3.1:8b,none,False,"litellm.Timeout: OllamaException: litellm.Timeout: Read timed out. Timeout passed=120.0, time taken=120.087 seconds",,,,,hosted: LiteLLM table (not used in this run),error: Timeout,
+17,hard,ollama/llama3.1:8b,none,False,"litellm.Timeout: OllamaException: litellm.Timeout: Read timed out. Timeout passed=120.0, time taken=120.199 seconds",,,,,hosted: LiteLLM table (not used in this run),error: Timeout,
+18,hard,ollama/llama3.1:8b,none,False,"litellm.Timeout: OllamaException: litellm.Timeout: Read timed out. Timeout passed=120.0, time taken=120.24 seconds",,,,,hosted: LiteLLM table (not used in this run),error: Timeout,
+19,hard,ollama/llama3.1:8b,none,False,"litellm.Timeout: OllamaException: litellm.Timeout: Read timed out. Timeout passed=120.0, time taken=121.171 seconds",,,,,hosted: LiteLLM table (not used in this run),error: Timeout,
+20,hard,ollama/llama3.1:8b,ollama/llama3.1:8b,False,,53.321,58,335,0.0,local ollama = $0 (LiteLLM table),ok,### Bug Explanation The bug in the provided code is that it 
